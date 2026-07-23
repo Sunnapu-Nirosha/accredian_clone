@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+:root {
+  --background: #f8f9fa;
+  --foreground: #171717;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-inter);
+  
+  --color-universal: #1A73E8;
+  --color-universal-hover: #1557b0;
+  --color-universal-light: #e8f0fe;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #f8f9fa; /* Keep light background for now to match the design */
+    --foreground: #171717;
+  }
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+}
